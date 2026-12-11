@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://b30o85ps888rp"]
+
+[ext_resource type="Shader" uid="uid://dqv7ojqyon3u7" path="res://addons/Mournguard-SceneManager/SceneManagerTransitionShader.gdshader" id="1_p6cbj"]
+
+[resource]
+shader = ExtResource("1_p6cbj")
+shader_parameter/noise_offset = Vector2(0, 0)
+shader_parameter/noise_scale = Vector2(0.72, 1.28)
+shader_parameter/progress = 1.0

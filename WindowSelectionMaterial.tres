@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://byfm6vi2n0g0t"]
+
+[ext_resource type="Shader" uid="uid://dtlvu1pjbtj8j" path="res://addons/Mournguard-Window/WindowSelectionShader.tres" id="1_qh4b8"]
+
+[resource]
+shader = ExtResource("1_qh4b8")
+shader_parameter/Color = Color(0.215, 0.5912501, 0.86, 0.48235294)
+shader_parameter/flow = Vector2(0, 0.4)
+shader_parameter/scale = Vector2(0.6, 0.8)

@@ -1,0 +1,109 @@
+[gd_scene format=3 uid="uid://g5twy1pu42af"]
+
+[ext_resource type="Theme" uid="uid://dt3w42rw0pml7" path="res://Themes/main.tres" id="1_gybnp"]
+[ext_resource type="Shader" uid="uid://dqv7ojqyon3u7" path="res://addons/Mournguard-SceneManager/SceneManagerTransitionShader.gdshader" id="3_iluo8"]
+
+[sub_resource type="Animation" id="Animation_oqddm"]
+resource_name = "Open"
+length = 0.3
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Mask/Content:mouse_filter")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [2, 1]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Mask:material:shader_parameter/progress")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 1.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Mask:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.033333335),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+
+[sub_resource type="Animation" id="Animation_iluo8"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Mask:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_rgdbf"]
+_data = {
+&"Open": SubResource("Animation_oqddm"),
+&"RESET": SubResource("Animation_iluo8")
+}
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_pnw2b"]
+resource_local_to_scene = true
+shader = ExtResource("3_iluo8")
+shader_parameter/noise_offset = Vector2(0, 0)
+shader_parameter/noise_scale = Vector2(0.72, 1.28)
+shader_parameter/progress = 0.0
+
+[node name="Window" type="Control" unique_id=1715257998]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("1_gybnp")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1923375016]
+unique_name_in_owner = true
+process_mode = 3
+libraries/ = SubResource("AnimationLibrary_rgdbf")
+
+[node name="Mask" type="ColorRect" parent="." unique_id=523909095]
+unique_name_in_owner = true
+clip_children = 1
+material = SubResource("ShaderMaterial_pnw2b")
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Content" type="Control" parent="Mask" unique_id=173685089]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
