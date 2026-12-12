@@ -1,3 +1,7 @@
-[![Godot](https://img.shields.io/badge/Godot_Engine-4.5beta3-blue?logo=godotengine)](https://godotengine.org)
 # Mournguard-Window
-Window system to implement open/close/drag/etc behaviors and simplify usage.
+
+Window components and transition visuals for in-game interfaces.
+
+## Dependencies
+
+- [Mournguard-SceneManager](https://github.com/mournguard/Mournguard-SceneManager)
