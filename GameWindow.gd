@@ -20,7 +20,7 @@ func _process(_delta: float) -> void:
 	if not %AnimationPlayer.is_playing(): return
 
 	# I don't see a case where UI animations should care about time_scale
-	%AnimationPlayer.speed_scale = Game.unscale(1) * transition_speed_scale
+	%AnimationPlayer.speed_scale = TimeManagement.unscale(1) * transition_speed_scale
 
 func bring_to_front() -> void:
 	if !is_inside_tree(): return
