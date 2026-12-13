@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://g5twy1pu42af"]
 
-[ext_resource type="Theme" uid="uid://dt3w42rw0pml7" path="res://Themes/main.tres" id="1_gybnp"]
+[ext_resource type="Theme" path="res://addons/Mournguard-Window/Themes/WindowTheme.tres" id="1_gybnp"]
 [ext_resource type="Shader" uid="uid://dqv7ojqyon3u7" path="res://addons/Mournguard-SceneManager/SceneManagerTransitionShader.gdshader" id="3_iluo8"]
 
 [sub_resource type="Animation" id="Animation_oqddm"]

@@ -41,7 +41,7 @@ func open() -> void:
 func close() -> void:
 	if not is_opened or is_closing: return
 
-	UI.select_next_window()
+	UI.select_next_window.emit()
 
 	%Mask.material.set('shader_parameter/noise_offset', Vector2(randf() * OFFSET_MAX, randf() * OFFSET_MAX))
 
